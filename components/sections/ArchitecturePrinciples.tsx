@@ -17,7 +17,7 @@ export function ArchitecturePrinciples() {
                 {tag}
               </span>
             </div>
-            <div className="text-xs leading-relaxed text-slate-600">{body}</div>
+            <div className="text-base leading-relaxed text-slate-600">{body}</div>
           </div>
         ))}
       </div>

@@ -14,7 +14,7 @@ export function Highlights() {
         {highlightStats.map(({ value, label }) => (
           <div key={label} className="rounded-lg border border-slate-200 bg-slate-50 px-3 py-4 text-center">
             <div className="text-2xl font-black tracking-tight text-brand-600">{value}</div>
-            <div className="mt-1 text-[10px] font-medium text-slate-500">{label}</div>
+            <div className="mt-1 text-xs font-medium text-slate-500">{label}</div>
           </div>
         ))}
       </div>
@@ -22,7 +22,7 @@ export function Highlights() {
       <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
         {achievements.map(({ category, items }) => (
           <div key={category} className="overflow-hidden rounded-lg border border-slate-200 bg-slate-50">
-            <div className="bg-ink-950 px-5 py-3 text-[11px] font-bold tracking-wide text-white">
+            <div className="bg-ink-950 px-5 py-3 text-xs font-bold tracking-wide text-white">
               {category.toUpperCase()}
             </div>
             <div>
@@ -32,10 +32,10 @@ export function Highlights() {
                   className={`px-5 py-3.5 ${i < items.length - 1 ? "border-b border-slate-200" : ""}`}
                 >
                   <div className="flex items-start gap-2">
-                    <Star className="mt-0.5 h-3 w-3 shrink-0 fill-brand-600 text-brand-600" aria-hidden />
+                    <Star className="mt-0.5 h-4 w-4 shrink-0 fill-brand-600 text-brand-600" aria-hidden />
                     <div>
-                      <div className="mb-0.5 text-xs font-bold text-ink-950">{label}</div>
-                      <div className="text-[11px] leading-relaxed text-slate-500">{detail}</div>
+                      <div className="mb-0.5 text-sm font-bold text-ink-950">{label}</div>
+                      <div className="text-base leading-relaxed text-slate-500">{detail}</div>
                     </div>
                   </div>
                 </div>

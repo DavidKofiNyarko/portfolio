@@ -67,15 +67,15 @@ export function PaymentEngine() {
 
       {/* Payment flow */}
       <div className="mb-8 rounded-lg border border-white/[0.08] bg-white/[0.03] p-6 sm:p-7">
-        <div className="mb-6 text-[11px] font-bold tracking-wide text-slate-500">
+        <div className="mb-6 text-xs font-bold tracking-wide text-slate-500">
           PAYMENT PROCESSING FLOW
         </div>
         <div className="flex flex-col gap-2 sm:flex-row sm:items-start">
           {flowNodes.map((node, i) => (
             <div key={node.label} className="flex flex-1 items-center gap-2 sm:block sm:gap-0">
               <div className={`flex-1 rounded-md border px-2.5 py-3 text-center sm:flex-none ${node.classes}`}>
-                <div className="mb-1 text-[11px] font-bold">{node.label}</div>
-                <div className="text-[10px] text-slate-500">{node.sub}</div>
+                <div className="mb-1 text-sm font-bold">{node.label}</div>
+                <div className="text-xs text-slate-500">{node.sub}</div>
               </div>
               {i < flowNodes.length - 1 && (
                 <ArrowRight className="mx-2 hidden h-4 w-4 shrink-0 self-center text-slate-600 sm:mt-3 sm:block" aria-hidden />
@@ -88,8 +88,8 @@ export function PaymentEngine() {
       <div className="mb-9 grid grid-cols-2 gap-4 lg:grid-cols-4">
         {stats.map(({ v, l }) => (
           <div key={l} className="rounded-lg border border-white/[0.08] bg-white/[0.03] px-4 py-5 text-center">
-            <div className="text-[22px] font-extrabold tracking-tight text-brand-600">{v}</div>
-            <div className="mt-1 text-[10px] leading-snug font-medium text-slate-500">{l}</div>
+            <div className="text-2xl font-extrabold tracking-tight text-brand-600">{v}</div>
+            <div className="mt-1 text-xs leading-snug font-medium text-slate-500">{l}</div>
           </div>
         ))}
       </div>

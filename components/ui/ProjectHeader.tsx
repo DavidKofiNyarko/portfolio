@@ -18,7 +18,7 @@ export function ProjectHeader({ num, name, subtitle, tone = "dark" }: ProjectHea
       >
         {name}
       </h2>
-      <div className={`mt-2 text-[15px] ${tone === "light" ? "text-slate-400" : "text-slate-500"}`}>
+      <div className={`mt-2 text-sm ${tone === "light" ? "text-slate-400" : "text-slate-500"}`}>
         {subtitle}
       </div>
       <div className="mt-5 h-[3px] w-9 bg-brand-600" />

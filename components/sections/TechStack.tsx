@@ -14,7 +14,7 @@ export function TechStack() {
           const tokens = accentTokens[accent];
           return (
             <div key={title} className="overflow-hidden rounded-lg border border-slate-200">
-              <div className={`px-5 py-3 text-xs font-bold tracking-wide text-white ${tokens.solidBg}`}>
+              <div className={`px-5 py-3 text-sm font-bold tracking-wide text-white ${tokens.solidBg}`}>
                 {title.toUpperCase()}
               </div>
               <div className="py-1">
@@ -23,8 +23,8 @@ export function TechStack() {
                     key={name}
                     className="flex flex-col gap-1 border-b border-slate-100 px-5 py-2.5 last:border-b-0 sm:flex-row sm:items-start sm:justify-between sm:gap-3"
                   >
-                    <div className="min-w-[120px] text-xs font-semibold text-ink-950">{name}</div>
-                    <div className="text-[11px] leading-relaxed text-slate-500 sm:text-right">{desc}</div>
+                    <div className="min-w-[120px] text-sm font-semibold text-ink-950">{name}</div>
+                    <div className="text-base leading-relaxed text-slate-500 sm:text-right">{desc}</div>
                   </div>
                 ))}
               </div>

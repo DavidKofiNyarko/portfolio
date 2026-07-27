@@ -22,13 +22,13 @@ export function Infrastructure() {
       <div className="grid grid-cols-1 items-start gap-10 lg:grid-cols-2 lg:gap-12">
         {/* Topology diagram */}
         <div>
-          <div className="mb-6 text-[11px] font-bold tracking-wide text-slate-500">
+          <div className="mb-6 text-xs font-bold tracking-wide text-slate-500">
             STANDARD DEPLOYMENT TOPOLOGY
           </div>
           <div className="flex flex-col items-stretch">
             {deploymentTopology.map((label, i) => (
               <div key={label}>
-                <div className={`rounded-md border px-5 py-3 text-center text-[13px] font-semibold ${rowClasses[i]}`}>
+                <div className={`rounded-md border px-5 py-3 text-center text-sm font-semibold ${rowClasses[i]}`}>
                   {label}
                 </div>
                 {i < deploymentTopology.length - 1 && (
@@ -43,7 +43,7 @@ export function Infrastructure() {
 
         {/* Platform capabilities */}
         <div>
-          <div className="mb-6 text-[11px] font-bold tracking-wide text-slate-500">
+          <div className="mb-6 text-xs font-bold tracking-wide text-slate-500">
             PLATFORM CAPABILITIES
           </div>
           <div className="flex flex-col gap-3">
@@ -56,13 +56,13 @@ export function Infrastructure() {
                     }`}
                     aria-hidden
                   />
-                  <div className="text-xs font-bold text-white">{platform}</div>
+                  <div className="text-sm font-bold text-white">{platform}</div>
                 </div>
                 <div className="flex flex-col gap-1.5 px-4 py-3">
                   {features.map((f) => (
-                    <div key={f} className="flex gap-2 text-[11px] text-slate-500">
+                    <div key={f} className="flex gap-2 text-base text-slate-500">
                       <Check
-                        className={`mt-0.5 h-3 w-3 shrink-0 ${
+                        className={`mt-0.5 h-4 w-4 shrink-0 ${
                           ["text-blue-500", "text-violet-500", "text-green-500", "text-amber-500"][i]
                         }`}
                         aria-hidden

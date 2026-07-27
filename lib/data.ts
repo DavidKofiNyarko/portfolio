@@ -32,9 +32,9 @@ export const brand = {
   secondaryTitles: ["Backend Engineer", "Technical Architect", "Cloud Solutions Engineer"],
   tagline:
     "Building scalable SaaS platforms, enterprise APIs, and cloud-native applications that power modern businesses.",
-  email: "david@davidnyarko.dev",
-  site: "davidnyarko.dev",
-  github: "github.com/davidnyarko",
+  email: "davidnyarko101@gmail.com",
+  site: "portfolio-delta-two-tcydxt7qpm.vercel.app",
+  github: "github.com/DavidKofiNyarko",
   linkedin: "linkedin.com/in/davidnyarko",
   year: 2025,
 };

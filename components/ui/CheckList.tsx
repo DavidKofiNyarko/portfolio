@@ -12,7 +12,7 @@ export function CheckList({ label, items, tone = "dark", accent }: CheckListProp
   return (
     <div>
       <div
-        className={`mb-3 text-xs font-bold tracking-wide uppercase ${
+        className={`mb-2 text-sm font-bold tracking-wide uppercase ${
           tone === "light" ? "text-slate-400" : "text-ink-950"
         }`}
       >
@@ -22,11 +22,11 @@ export function CheckList({ label, items, tone = "dark", accent }: CheckListProp
         {items.map((item) => (
           <li
             key={item}
-            className={`flex gap-2.5 text-xs leading-relaxed ${
+            className={`flex gap-2.5 text-base leading-relaxed ${
               tone === "light" ? "text-slate-500" : "text-slate-600"
             }`}
           >
-            <Check className={`mt-0.5 h-3.5 w-3.5 shrink-0 ${accentClass}`} aria-hidden />
+            <Check className={`mt-0.5 h-4 w-4 shrink-0 ${accentClass}`} aria-hidden />
             {item}
           </li>
         ))}

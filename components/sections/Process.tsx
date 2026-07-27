@@ -24,7 +24,7 @@ export function Process() {
               </div>
               <div>
                 <div className="mb-1.5 text-sm font-bold text-white">{step.title}</div>
-                <div className="text-xs leading-relaxed text-slate-500">{step.desc}</div>
+                <div className="text-base leading-relaxed text-slate-500">{step.desc}</div>
               </div>
             </div>
           );

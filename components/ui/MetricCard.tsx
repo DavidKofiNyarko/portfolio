@@ -17,7 +17,7 @@ export function MetricCard({ value, label, tone = "dark" }: MetricCardProps) {
         {value}
       </div>
       <div
-        className={`mt-1 text-[11px] leading-snug font-medium tracking-wide ${
+        className={`mt-1 text-xs leading-snug font-medium tracking-wide ${
           tone === "light" ? "text-slate-500" : "text-slate-500"
         }`}
       >

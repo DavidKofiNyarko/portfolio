@@ -29,7 +29,7 @@ export function Contact() {
 
               <div className="mt-7 mb-7 h-[3px] w-10 bg-brand-600" />
 
-              <p className="mb-10 text-sm leading-[1.8] text-slate-500">
+              <p className="mb-10 text-base leading-relaxed text-slate-500">
                 Whether you&rsquo;re scaling an existing platform, building a new product from the ground
                 up, or need a technical architect to lead your engineering team — I&rsquo;m available for
                 consulting engagements, fractional technical lead roles, and senior contract positions.
@@ -43,7 +43,7 @@ export function Contact() {
                     </span>
                     <span>
                       <span className="eyebrow block text-slate-600">{label}</span>
-                      <span className="mt-0.5 block text-[13px] font-medium text-white">{value}</span>
+                      <span className="mt-0.5 block text-base font-medium text-white">{value}</span>
                     </span>
                   </a>
                 ))}
@@ -63,18 +63,18 @@ export function Contact() {
                     ))}
                   </div>
                 </div>
-                <div className="mb-1 text-[11px] text-slate-500">Scan to visit portfolio</div>
-                <div className="font-mono text-[11px] font-semibold text-ink-950">{brand.site}</div>
+                <div className="mb-1 text-xs text-slate-500">Scan to visit portfolio</div>
+                <div className="font-mono text-xs font-semibold text-ink-950">{brand.site}</div>
               </div>
 
               <div className="rounded-[10px] border border-blue-500/25 bg-blue-500/10 p-6">
-                <div className="mb-3 text-[11px] font-semibold tracking-wide text-blue-300">
+                <div className="mb-3 text-xs font-semibold tracking-wide text-blue-300">
                   ENGAGEMENT TYPES
                 </div>
                 <div className="flex flex-col gap-2">
                   {engagementTypes.map((item) => (
-                    <div key={item} className="flex gap-2.5 text-xs text-slate-400">
-                      <span className="mt-1.5 h-[3px] w-[3px] shrink-0 rounded-full bg-accent-400" aria-hidden />
+                    <div key={item} className="flex gap-2.5 text-sm text-slate-400">
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent-400" aria-hidden />
                       {item}
                     </div>
                   ))}
@@ -82,14 +82,14 @@ export function Contact() {
 
                 <div className="mt-5 flex items-center justify-between border-t border-white/[0.08] pt-4">
                   <div>
-                    <div className="mb-0.5 text-[10px] text-slate-600">Rate Range</div>
+                    <div className="mb-0.5 text-xs text-slate-600">Rate Range</div>
                     <div className="text-lg font-extrabold text-white">
-                      $150 – $300<span className="text-xs font-normal text-slate-500">/hr</span>
+                      $150 – $300<span className="text-sm font-normal text-slate-500">/hr</span>
                     </div>
                   </div>
                   <div className="text-right">
-                    <div className="mb-0.5 text-[10px] text-slate-600">Availability</div>
-                    <div className="text-[13px] font-bold text-accent-400">Open to Opportunities</div>
+                    <div className="mb-0.5 text-xs text-slate-600">Availability</div>
+                    <div className="text-sm font-bold text-accent-400">Open to Opportunities</div>
                   </div>
                 </div>
               </div>
@@ -98,11 +98,11 @@ export function Contact() {
 
           {/* Closing statement */}
           <div className="mt-12 border-t border-white/[0.08] pt-6 text-center">
-            <p className="text-sm leading-relaxed text-slate-600 italic">
+            <p className="text-base leading-relaxed text-slate-600 italic">
               &ldquo;I don&rsquo;t just write code — I architect systems, document decisions, and deliver
               software that teams can own and operate with confidence for years.&rdquo;
             </p>
-            <div className="mt-2 text-xs font-semibold text-slate-700">
+            <div className="mt-2 text-base font-semibold text-slate-700">
               — David Nyarko, Senior Full-Stack Software Engineer
             </div>
           </div>

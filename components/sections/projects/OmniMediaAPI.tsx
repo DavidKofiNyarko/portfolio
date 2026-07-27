@@ -76,16 +76,16 @@ export function OmniMediaAPI() {
 
       {/* Clean Architecture layers */}
       <div className="mb-8 rounded-lg border border-slate-200 bg-white p-6 sm:p-7">
-        <div className="mb-5 text-[11px] font-bold tracking-wide text-slate-500">
+        <div className="mb-5 text-xs font-bold tracking-wide text-slate-500">
           CLEAN ARCHITECTURE LAYERS
         </div>
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
           {layers.map(({ layer, items, classes, head }) => (
             <div key={layer} className={`overflow-hidden rounded-md border ${classes}`}>
-              <div className={`px-3 py-2 text-[11px] font-bold text-white ${head}`}>{layer}</div>
+              <div className={`px-3 py-2 text-xs font-bold text-white ${head}`}>{layer}</div>
               <div className="p-3">
                 {items.map((item) => (
-                  <div key={item} className="border-b border-black/[0.04] py-1 text-[11px] text-slate-600 last:border-b-0">
+                  <div key={item} className="border-b border-black/[0.04] py-1 text-sm text-slate-600 last:border-b-0">
                     {item}
                   </div>
                 ))}
@@ -104,14 +104,14 @@ export function OmniMediaAPI() {
 
       <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
         <div>
-          <div className="mb-3 text-xs font-bold tracking-wide text-ink-950 uppercase">
+          <div className="mb-3 text-sm font-bold tracking-wide text-ink-950 uppercase">
             API Design Principles
           </div>
           <div className="flex flex-col gap-2.5">
             {designPrinciples.map(({ title, desc }) => (
-              <div key={title} className="rounded-md border border-slate-200 bg-white p-3.5">
-                <div className="mb-1 text-xs font-semibold text-ink-950">{title}</div>
-                <div className="text-[11px] leading-relaxed text-slate-500">{desc}</div>
+              <div key={title} className="rounded-md border border-slate-200 bg-white p-4">
+                <div className="mb-1 text-sm font-semibold text-ink-950">{title}</div>
+                <div className="text-base leading-relaxed text-slate-500">{desc}</div>
               </div>
             ))}
           </div>
@@ -129,10 +129,10 @@ export function OmniMediaAPI() {
             ]}
           />
           <div className="mt-6">
-            <div className="mb-3 text-xs font-bold tracking-wide text-ink-950 uppercase">
+            <div className="mb-3 text-sm font-bold tracking-wide text-ink-950 uppercase">
               Lessons Learned
             </div>
-            <div className="rounded-r-md border-l-[3px] border-brand-600 bg-blue-50 px-4 py-3.5 text-xs leading-relaxed text-blue-900">
+            <div className="rounded-r-md border-l-[3px] border-brand-600 bg-blue-50 px-4 py-3.5 text-base leading-relaxed text-blue-900">
               Implementing Clean Architecture from the start—rather than refactoring toward it—dramatically
               reduces the cost of changing business rules without touching infrastructure. Discipline in
               layer separation pays dividends across every future feature sprint.

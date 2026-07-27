@@ -13,7 +13,7 @@ export function Cover() {
       </div>
 
       {/* Main content */}
-      <div className="mx-auto grid w-full max-w-4xl flex-1 grid-cols-1 items-center gap-12 px-6 py-16 sm:px-10 md:grid-cols-2 md:px-20 md:py-0">
+      <div className="mx-auto grid w-full max-w-6xl flex-1 grid-cols-1 items-center gap-12 px-6 py-16 sm:px-10 md:grid-cols-2 md:px-20 md:py-0">
         {/* Left */}
         <div>
           <div className="eyebrow mb-6 text-accent-400">{brand.title}</div>
@@ -26,11 +26,11 @@ export function Cover() {
 
           <div className="my-6 h-1 w-12 bg-brand-600" />
 
-          <p className="max-w-xs text-[13px] leading-relaxed text-slate-400">{brand.tagline}</p>
+          <p className="max-w-md text-base leading-relaxed text-slate-400">{brand.tagline}</p>
 
           <div className="mt-9 flex flex-col gap-1.5">
             {brand.secondaryTitles.map((t) => (
-              <div key={t} className="flex items-center gap-2.5 text-xs font-medium text-slate-500">
+              <div key={t} className="flex items-center gap-2.5 text-base font-medium text-slate-500">
                 <span className="h-px w-4 bg-brand-600" aria-hidden />
                 {t}
               </div>
@@ -49,7 +49,7 @@ export function Cover() {
                 {items.map((item) => (
                   <span
                     key={item}
-                    className="rounded border border-blue-500/30 bg-blue-500/[0.15] px-2.5 py-1 text-[11px] font-medium text-blue-300"
+                    className="rounded border border-blue-500/30 bg-blue-500/[0.15] px-3 py-1.5 text-sm font-medium text-blue-300"
                   >
                     {item}
                   </span>
@@ -61,8 +61,8 @@ export function Cover() {
           <div className="mt-6 grid grid-cols-2 gap-4 border-t border-white/[0.08] pt-5">
             {heroStats.map(({ value, label }) => (
               <div key={label}>
-                <div className="text-[22px] font-extrabold tracking-tight text-brand-600">{value}</div>
-                <div className="mt-0.5 text-[10px] font-medium text-slate-500">{label}</div>
+                <div className="text-2xl font-extrabold tracking-tight text-brand-600">{value}</div>
+                <div className="mt-0.5 text-sm font-medium text-slate-500">{label}</div>
               </div>
             ))}
           </div>
@@ -70,7 +70,7 @@ export function Cover() {
       </div>
 
       {/* Footer */}
-      <div className="mx-auto flex w-full max-w-4xl items-center justify-between border-t border-white/[0.06] px-6 py-5 sm:px-10 md:px-20">
+      <div className="mx-auto flex w-full max-w-6xl items-center justify-between border-t border-white/[0.06] px-6 py-5 sm:px-10 md:px-20">
         <div className="hidden gap-6 sm:flex">
           {[brand.site, brand.github, brand.linkedin].map((link) => (
             <div key={link} className="page-index text-slate-600">

@@ -58,23 +58,23 @@ export function BuzzPlatform() {
 
       {/* Notification flow diagram */}
       <div className="mb-8 rounded-lg border border-slate-200 bg-slate-50 p-6 sm:p-7">
-        <div className="mb-5 text-[11px] font-bold tracking-wide text-slate-500">
+        <div className="mb-5 text-xs font-bold tracking-wide text-slate-500">
           NOTIFICATION DELIVERY ARCHITECTURE
         </div>
         <div className="flex flex-col items-stretch gap-3 sm:flex-row sm:items-center">
-          <div className="rounded-md border border-slate-700 bg-ink-950 px-4 py-3 text-center text-xs font-semibold whitespace-nowrap text-white">
+          <div className="rounded-md border border-slate-700 bg-ink-950 px-4 py-3 text-center text-sm font-semibold whitespace-nowrap text-white">
             Client Application
           </div>
           <ArrowRight className="mx-auto h-4 w-4 shrink-0 rotate-90 text-slate-400 sm:mx-0 sm:rotate-0" aria-hidden />
-          <div className="rounded-md bg-brand-600 px-4 py-3 text-center text-xs font-semibold whitespace-nowrap text-white">
+          <div className="rounded-md bg-brand-600 px-4 py-3 text-center text-sm font-semibold whitespace-nowrap text-white">
             Buzz API
           </div>
           <ArrowRight className="mx-auto h-4 w-4 shrink-0 rotate-90 text-slate-400 sm:mx-0 sm:rotate-0" aria-hidden />
           <div className="flex flex-1 flex-col gap-2">
             {channels.map(({ ch, provider, classes }) => (
               <div key={ch} className={`flex items-center justify-between rounded-md border px-3.5 py-2 ${classes}`}>
-                <span className="text-[11px] font-semibold">{ch}</span>
-                <span className="font-mono text-[10px] opacity-70">{provider}</span>
+                <span className="text-sm font-semibold">{ch}</span>
+                <span className="font-mono text-xs opacity-70">{provider}</span>
               </div>
             ))}
           </div>

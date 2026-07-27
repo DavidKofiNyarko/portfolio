@@ -31,8 +31,8 @@ export function PageShell({
       }`}
     >
       <div
-        className={`mx-auto px-6 py-20 sm:px-10 sm:py-24 md:px-16 lg:px-20 ${
-          wide ? "max-w-6xl" : "max-w-5xl"
+        className={`mx-auto px-6 py-20 sm:px-10 sm:py-24 md:px-16 lg:px-24 ${
+          wide ? "max-w-7xl" : "max-w-6xl"
         } ${className}`}
       >
         {children}
