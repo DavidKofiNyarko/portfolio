@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+/*
+ * Fonts: this project ships with a system font stack so it builds and runs
+ * with zero network dependency. For production, swap in next/font/google:
+ *
+ *   import { Inter, JetBrains_Mono } from "next/font/google";
+ *   const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
+ *   const mono = JetBrains_Mono({ variable: "--font-jetbrains-mono", subsets: ["latin"] });
+ *
+ * ...then apply `${inter.variable} ${mono.variable}` on the <html> element
+ * in app/layout.tsx. The --font-sans / --font-mono variables below will
+ * pick the custom fonts up automatically once defined.
+ */
+@theme inline {
+  --font-sans: var(
+    --font-inter,
+    "Inter",
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif
+  );
+  --font-mono: var(
+    --font-jetbrains-mono,
+    "JetBrains Mono",
+    ui-monospace,
+    "SFMono-Regular",
+    Menlo,
+    Consolas,
+    monospace
+  );
+
+  --color-ink-950: #0f172a;
+  --color-ink-900: #1e293b;
+  --color-ink-800: #334155;
+  --color-brand-600: #2563eb;
+  --color-brand-500: #3b82f6;
+  --color-accent-400: #38bdf8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #ffffff;
+    color: #1e293b;
+  }
+
+  ::selection {
+    background-color: #2563eb;
+    color: #ffffff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+}
+
+@layer utilities {
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  .page-index {
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    letter-spacing: 0.05em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print / PDF export styles */
+@media print {
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    color-adjust: exact;
+  }
+
+  html,
+  body {
+    background: #ffffff;
+  }
+
+  /* Hide floating chrome that only makes sense in-browser */
+  [data-print-hide="true"] {
+    display: none !important;
+  }
+
+  /* Keep cards and diagram blocks intact rather than splitting across pages */
+  .print-avoid-break {
+    break-inside: avoid;
+  }
+}
+
