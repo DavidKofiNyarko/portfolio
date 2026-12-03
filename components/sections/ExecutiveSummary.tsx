@@ -13,13 +13,13 @@ export function ExecutiveSummary() {
       <div className="grid grid-cols-1 gap-10 md:grid-cols-2 md:gap-12">
         <div>
           <p className="mb-5 text-base leading-relaxed text-slate-700">
-            David Nyarko is a Senior Full-Stack Software Engineer and Technical Architect with over six
-            years of experience designing and delivering enterprise-grade software solutions. He
-            specializes in building scalable SaaS platforms, high-performance REST APIs, and cloud-native
+            David Nyarko is a Full-Stack Software Engineer and Technical Architect with over six
+            years of experience designing and delivering enterprise-grade software solutions.
+            I specialize in building scalable SaaS platforms, high-performance REST APIs, and cloud-native
             applications that serve modern businesses at scale.
           </p>
           <p className="mb-8 text-base leading-relaxed text-slate-700">
-            With a deep command of both frontend and backend engineering, David bridges the gap between
+            With a deep command of both frontend and backend engineering, I bridges the gap between
             product vision and technical execution — delivering production-ready software that is robust,
             maintainable, and architecturally sound.
           </p>
